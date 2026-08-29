@@ -1,0 +1,4 @@
+interface:
+  display_name: "珍妮丁丁的封面包装 Skill"
+  short_description: "把一期视频素材包装成封面、平台标题、描述、标签和完整发布方案"
+  default_prompt: "使用 $jennie-dingding-cover-packager 包装这期视频；我会提供一期素材和目标平台。"
